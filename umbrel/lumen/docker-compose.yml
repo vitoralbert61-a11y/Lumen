@@ -9,7 +9,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/vitoralbert61-a11y/lumen:1.4.1@sha256:e6169d5b3858a282888cfca9c58f04a6ae7511fb1104f4e10a465cf32e4751f6
+    image: ghcr.io/vitoralbert61-a11y/lumen:1.4.1@sha256:e9f438c19153638aa7c4c026dbac730d91b860416995eb2c601f1c4a20fd7566
     user: "1000:1000"
     init: true
     restart: on-failure
