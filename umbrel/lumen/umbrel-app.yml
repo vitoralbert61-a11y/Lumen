@@ -1,0 +1,68 @@
+manifestVersion: 1
+id: lumen
+storage:
+  dataRoot: data
+folderAccess:
+  - id: photos
+    name: Photos
+    note: Optional. By default Lumen keeps your photos inside its own app data. Select a folder (for example in Home or on an external drive) to use it instead; photos already in it show up in Lumen, and phone backups and uploads are saved there.
+    mounts:
+      - service: web
+        targetPath: /fotos
+environment:
+  - name: TZ
+    services:
+      - web
+    default: Etc/UTC
+    note: >-
+      Your time zone, for example America/Sao_Paulo or Europe/London. Lumen uses it to show the right date and time for videos and phone backups. Leave empty to use UTC.
+category: files
+name: Lumen
+version: "1.4.1"
+tagline: Photo gallery and phone backup with on-device AI, people and places
+description: >-
+  📸 Lumen is a lightweight photo gallery for your Umbrel, with automatic phone backup and smart organization that runs entirely on your device. No photo ever leaves your Umbrel.
+
+
+  On first launch, create the administrator account. You can then add more users in Settings; each user has their own photos, albums and trash.
+
+
+  Features:
+
+
+  - Timeline grouped by day, with a fast date scrubber and a gesture-friendly viewer (swipe, pinch to zoom, videos)
+
+  - Albums, favorites, folders, trash (30 days) and search by date, file name or city
+
+  - Duplicate detection: the same photo is never stored twice
+
+  - Smart categories with on-device AI (Work, Documents, Screenshots, People, Places, Food, Animals...), and it learns from photos you tag
+
+  - Face recognition that groups photos by person
+
+  - Places from photo GPS (offline reverse geocoding) with a map
+
+  - Memories: on this day, trips, monthly highlights and moments with a person
+
+
+  The first time, Lumen downloads its AI models (about 170 MB) and analyzes your photos in the background, which can take a while on a Raspberry Pi.
+
+
+  Lumen uses its own user accounts instead of the Umbrel login, so the Android companion app can back up photos directly.
+releaseNotes: ""
+developer: vitoralbert61-a11y
+website: https://github.com/vitoralbert61-a11y/lumen
+dependencies: []
+repo: https://github.com/vitoralbert61-a11y/lumen
+support: https://github.com/vitoralbert61-a11y/lumen/issues
+port: 4700
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+backupIgnore:
+  - data/lumen/miniaturas/*
+  - data/lumen/previas/*
+  - data/lumen/modelos/*
+submitter: vitoralbert61-a11y
+submission: https://github.com/getumbrel/umbrel-apps/pull/0000

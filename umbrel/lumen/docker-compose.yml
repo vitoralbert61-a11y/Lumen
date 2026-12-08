@@ -1,0 +1,21 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: lumen_web_1
+      APP_PORT: 4700
+      # Lumen has its own user accounts; the Android companion app talks to the API directly
+      PROXY_AUTH_ADD: "false"
+
+  web:
+    image: ghcr.io/vitoralbert61-a11y/lumen:1.4.1@sha256:e6169d5b3858a282888cfca9c58f04a6ae7511fb1104f4e10a465cf32e4751f6
+    user: "1000:1000"
+    init: true
+    restart: on-failure
+    stop_grace_period: 30s
+    environment:
+      TZ: Etc/UTC
+    volumes:
+      - ${APP_DATA_DIR}/data/lumen:/data
+      - ${APP_DATA_DIR}/data/fotos:/fotos
