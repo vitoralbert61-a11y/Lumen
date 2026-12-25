@@ -1,0 +1,1 @@
+ghcr.io/vitoralbert61-a11y/lumen:1.6.1@sha256:ba97c8a8918a1815f89bd234b17b3636fbc7d6e25876ddf8f9bed7d5976a546c
